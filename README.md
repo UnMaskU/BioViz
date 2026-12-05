@@ -35,7 +35,7 @@ where $\mu$ is the resampled force value for each block and $d_i$ denotes the ra
 
 **Steps:**
 1. Switch to the **Force Plate Data Preprocessing** tab.
-2. Click **Open File** and select the raw data file (e.g., from `sample_data/`).
+2. Click **Open File** and select the raw data file (e.g., from `sample_data/test.xlsx`).
 3. Click **Process and Save** to automatically align the data and export a new `.xlsx` file.
 
 ![Force Plate Data Preprocessing](./image/image.png)
