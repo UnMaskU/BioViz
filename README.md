@@ -50,7 +50,7 @@ where $\mu$ is the resampled force value for each block and $d_i$ denotes the ra
 Displays marker trajectories and force-plate signals on a unified time axis with amplitude scaling, offset adjustment, zooming, and panning.
 
 - **Single-file multi-curve comparison & local zoom:**
-  1. Load the `.xlsx` file in **Time Coordinate View**, choose the target **Marker** and data sub-item (`X`, `Y`, `Z`), and click **Show Curve**.
+  1. Load the `.xlsx` file in **Time Coordinate View** (e.g., from `sample_data/05.xlsx`), choose the target **Marker** and data sub-item (`X`, `Y`, `Z`), and click **Show Curve**.
   2. Adjust **Offset** and **Zoom(Y-Axis)** to equalize amplitudes for visual comparison.
   3. Enter a scaling factor under **Horizontal Axis - Zoom** and click **Apply** to inspect a specific frame window (e.g., frames `1` to `900`).
 - **Dual Y-axis kinematic–kinetic comparison:**
