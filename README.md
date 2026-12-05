@@ -109,6 +109,7 @@ If you use **BioViz** in your research, please cite this repository and Zenodo a
 - Kang JG, Liu YF, Hao M, Shan GB. *Case report: Asymmetric and hierarchical control in world-record rope skipping—biomechanical insights into extreme speed performance.* Frontiers in Psychology. 2025;16:1697856.
 - Li F, Li S, Zhang X, Shan G. *Biomechanical insights for developing evidence-based training programs: unveiling the kinematic secrets of the overhead forehand smash in badminton through novice-skilled player comparison.* Appl. Sci. 2023;13:12488.
 - Shan G, Liu YF, Gorges T, Zhang X, Witte K. *Pilot study on the biomechanical quantification of effective offensive range and ball speed enhancement of the diving header in soccer: insights for skill advancement and application strategy.* Appl. Sci. 2024;14(2):946.
+- Wang XP, Liu YF, Kong JG, Zhou Q, Zhang K, Chai ZM. *Biomechanical analysis of Peking Opera hat-wing technique.* Sci. Rep. 2026;16:29692. https://doi.org/10.1038/s41598-026-59747-6
 
 ---
 
