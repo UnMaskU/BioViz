@@ -87,7 +87,7 @@ Renders 2D planar projections (`X-Y`, `X-Z`, `Y-Z`) and 3D trajectories (`X-Y-Z`
 Computes user-defined secondary variables (such as velocity or acceleration) frame by frame and exports an updated `.xlsx` file.
 
 **Example — Calculating Instantaneous Acceleration (from Frame 3 onward):**
-1. Open the target `.xlsx` file in **Data Calculation - Compute**(e.g., from `sample_data/t01.xlsx`).
+1. Open the target `.xlsx` file in **Data Calculation - Compute** (e.g., from `sample_data/t01.xlsx`).
 2. Under **Add Data Item**, enter a new variable name (e.g., `L3_acceleration`) and specify component names and units (e.g., `X`, `Y`, `Z` in `mm/s^2` or `m/s^2`), then click **Add**.
 3. Under **Variable Name for Frame r**, select the marker and sub-item and click **Generate Variable Name** to obtain cell references (such as `app.RAW3{5+r,126}` for `X`, `app.RAW3{5+r,127}` for `Y`, and `app.RAW3{5+r,128}` for `Z`).
 4. Enter the custom formula for each component, set the frame range (e.g., starting from frame `3` for second-order finite-difference acceleration), and click **Calculate**.
